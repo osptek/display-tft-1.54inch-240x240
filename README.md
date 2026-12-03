@@ -47,15 +47,23 @@
 <table>
   <tr>
     <td align="center" width="50%">
+      <b>YDP154B001-V1</b>
+      <br>
+      <sub>ST7789P3 · SPI · 触摸 — · <a href="./versions/YDP154B001-V1/">完整资料 →</a></sub>
+    </td>
+    <td align="center" width="50%">
       <b>YDP154H002-V1</b>
       <br>
       <sub>ST7789V2 · SPI · 触摸 — · <a href="./versions/YDP154H002-V1/">完整资料 →</a></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <b>YDP154H009-V2</b>
       <br>
       <sub>ST7789T3 · SPI · 触摸 — · <a href="./versions/YDP154H009-V2/">完整资料 →</a></sub>
     </td>
+    <td></td>
   </tr>
 </table>
 
@@ -63,6 +71,7 @@
 
 | 版本 | 驱动 IC | 触摸驱动 | 接口 | |
 | :--- | :--- | :--- | :--- | :--- |
+| YDP154B001-V1 | ST7789P3 | — | SPI | [完整资料](./versions/YDP154B001-V1/) |
 | YDP154H002-V1 | ST7789V2 | — | SPI | [完整资料](./versions/YDP154H002-V1/) |
 | YDP154H009-V2 | ST7789T3 | — | SPI | [完整资料](./versions/YDP154H009-V2/) |
 

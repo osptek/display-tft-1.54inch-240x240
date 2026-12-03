@@ -47,15 +47,23 @@ Repo id: `display-tft-1.54inch-240x240`
 <table>
   <tr>
     <td align="center" width="50%">
+      <b>YDP154B001-V1</b>
+      <br>
+      <sub>ST7789P3 · SPI · Touch — · <a href="./versions/YDP154B001-V1/">Full docs →</a></sub>
+    </td>
+    <td align="center" width="50%">
       <b>YDP154H002-V1</b>
       <br>
       <sub>ST7789V2 · SPI · Touch — · <a href="./versions/YDP154H002-V1/">Full docs →</a></sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="50%">
       <b>YDP154H009-V2</b>
       <br>
       <sub>ST7789T3 · SPI · Touch — · <a href="./versions/YDP154H009-V2/">Full docs →</a></sub>
     </td>
+    <td></td>
   </tr>
 </table>
 
@@ -63,6 +71,7 @@ Repo id: `display-tft-1.54inch-240x240`
 
 | Version | Driver IC | Touch IC | Interface | |
 | :--- | :--- | :--- | :--- | :--- |
+| YDP154B001-V1 | ST7789P3 | — | SPI | [Full docs](./versions/YDP154B001-V1/) |
 | YDP154H002-V1 | ST7789V2 | — | SPI | [Full docs](./versions/YDP154H002-V1/) |
 | YDP154H009-V2 | ST7789T3 | — | SPI | [Full docs](./versions/YDP154H009-V2/) |
 
